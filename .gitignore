@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+# AOC asks that puzzle inputs are not committed.
+inputs/*
+!inputs/.gitkeep
+
+# Local scratch/state
+.aoc-cache.json
+*.log

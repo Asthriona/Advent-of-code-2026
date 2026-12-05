@@ -1,0 +1,16 @@
+{
+  "name": "aoc-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "aoc": "node aoc.mjs",
+    "init": "node aoc.mjs init",
+    "fetch": "node aoc.mjs fetch",
+    "run": "node aoc.mjs run",
+    "submit": "node aoc.mjs submit"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
